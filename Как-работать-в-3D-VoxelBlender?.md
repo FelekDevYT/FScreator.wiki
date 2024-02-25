@@ -6,6 +6,8 @@ Height  = 1
 
 Length  = 1
 
+Обычная текстура созданного блока: "def"
+
 
 ![image](https://github.com/FelekDevYT/FScreator/assets/149813486/ff6461c2-60e9-44e3-a3ec-156b472a479e)
 
